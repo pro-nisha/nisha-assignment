@@ -1,0 +1,7 @@
+
+behave
+great-expectations
+pandas
+sqlite-utils
+dbt-core
+dbt-sqlite

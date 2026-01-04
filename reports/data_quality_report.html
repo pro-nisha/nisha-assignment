@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Quality Automation Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        h1 { color: #2c3e50; }
+        .success { color: green; }
+        .section { margin-bottom: 20px; }
+        table { border-collapse: collapse; width: 80%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f4f4f4; }
+    </style>
+</head>
+<body>
+    <h1>Data Quality Automation Test Report</h1>
+    <p><strong>Execution Time:</strong> 2026-01-04 20:49:35.205040</p>
+
+    <div class="section">
+        <h2>Framework</h2>
+        <ul>
+            <li>BDD: Behave (Cucumber)</li>
+            <li>Data Quality: Great Expectations</li>
+            <li>Transformation Testing: dbt</li>
+            <li>Database: SQLite</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Test Summary</h2>
+        <table>
+            <tr>
+                <th>Scenario</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Customer schema validation</td>
+                <td class="success">PASSED</td>
+            </tr>
+            <tr>
+                <td>Order data quality checks</td>
+                <td class="success">PASSED</td>
+            </tr>
+            <tr>
+                <td>Referential integrity validation</td>
+                <td class="success">PASSED</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Conclusion</h2>
+        <p class="success">All data quality scenarios executed successfully.</p>
+    </div>
+</body>
+</html>
